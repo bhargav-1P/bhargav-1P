@@ -8,7 +8,7 @@
 
 EEE graduate (2023).  
 After a MERN bootcamp, I realized the market wants engineers who understand the machine, not just the framework.  
-Now I’m building core fundamentals (OS, Networks, DBMS) and solving DSA daily.
+Now solving DSA 
 
 ---
 
